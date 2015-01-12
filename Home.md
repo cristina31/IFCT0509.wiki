@@ -38,9 +38,7 @@ Sin embargo un servidor compartido es aquel que no dedica todos sus recursos a s
 ![esquema servidor] (http://i877.photobucket.com/albums/ab336/cesarkrall/Divulgacion/CU00408A_2.png)
 
 ***
-
-###4._ENUMERAR SERVICIOS DE INTERNET
-
+###4._ENUMERAR SERVICIOS DE SERVIDORES
 Existen gran cantidad de tipos de servidores o roles que estos pueden desempeñar. En la siguiente relación enumeramos algunos de los más comunes.
 
 1. Servidor de archivos: es aquel que almacena y sirve ficheros a equipos de una red.
