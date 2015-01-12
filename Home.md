@@ -35,7 +35,7 @@ Se denomina servidor dedicado, aquel que dedica todos sus recursos a atender sol
 
 Sin embargo un servidor compartido es aquel que no dedica todos sus recursos a servir las peticiones de los clientes, sino que también es utilizado por un usuario para trabajar de forma local.
 
-
+![esquema servidor] (http://i877.photobucket.com/albums/ab336/cesarkrall/Divulgacion/CU00408A_2.png)
 
 ***
 
