@@ -18,7 +18,7 @@ En inglés, **Fully Qualified Domain Name**. Nombre de Dominio Totalmente Califi
 
 ###ENUMERAR SERVICIOS DE INTERNET
 
-**Tipos de servidores:**
+**Tipos de servidores**:
 
 servidor de base de datos
 servidor de archivos
