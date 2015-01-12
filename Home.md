@@ -10,11 +10,17 @@ Las direcciones IP (siglas de Internet Protocol) son etiquetas numéricas utiliz
 ![imagen de esquema IP] (https://curiosoando.com/wp-content/uploads/2013/06/esquema_IP_privadas_e_IP_publicas.png)
 
 
+***
+
+
 ### ¿QUÉ ES FQDN?
 En inglés, **Fully Qualified Domain Name**. Nombre de Dominio Totalmente Calificado. Nombre completo de un sistema y no solo el nombre del sistema. Un nombre de dominio inequívoco que especifica la ubicación exacta de un equipo dentro de la jerarquía del dominio. El nombre de dominio completo de un equipo específico o host en Internet. El FQDN consta de dos partes: el nombre de host y el nombre de dominio. Por ejemplo, "panamacom" es un nombre de sistema y "panamacom.com" es un **FQDN**
 
 
 [FQDN] (http://es.wikipedia.org/wiki/FQDN)
+
+
+***
 
 ###ENUMERAR SERVICIOS DE INTERNET
 
@@ -31,6 +37,28 @@ En inglés, **Fully Qualified Domain Name**. Nombre de Dominio Totalmente Califi
 ***
 
 
-
 ###¿QUÉ ES UN SERVIDOR Y UN CLIENTE?
 
+
+Un **servidor**, es un ordenador que está al “servicio” de otras máquinas, ordenadores o personas llamadas **clientes** y que le suministran a estos, todo tipo de información. 
+
+
+Un servidor es un equipo informático que forma parte de una red y provee servicios a otros equipos cliente.
+
+Se denomina __servidor dedicado__, aquel que dedica todos sus recursos a atender solicitudes de los equipos cliente.
+
+Sin embargo un __servidor compartido__ es aquel que no dedica todos sus recursos a servir las peticiones de los clientes, sino que también es utilizado por un usuario para trabajar de forma local.
+
+Existen gran cantidad de tipos de servidores o roles que estos pueden desempeñar. En la siguiente relación enumeramos algunos de los más comunes.
+
+Servidor de archivos: es aquel que almacena y sirve ficheros a equipos de una red.
+Servidor de Directorio Activo/Dominio: es el que mantiene la información sobre los usuarios, equipos y grupos de una red.
+Servidor de Impresión: se encarga de servir impresoras a los equipos cliente y poner en la cola los trabajos de impresión que estos generan.
+Servidor de Correo: se encarga de gestionar el flujo de correo electrónico de los usuarios, envía, recibe y almacena los correos de una organización.
+Servidor de Fax: gestiona el envío, recepción y almacenamiento de los faxes.
+Servidor Proxy: su principal función es guardar en memoria caché las paginas web a las que acceden los usuarios de la red durante un cierto tiempo, de esta forma las siguientes veces que estos acceden al mismo contenido, la respuesta es más rápida.
+Servidor Web: Almacena contenido web y lo pone al servicio de aquellos usuarios que lo solicitan.
+Servidor de Base de Datos: es aquel que provee servicios de base de datos a otros programas o equipos cliente.
+Servidor DNS: permite establecer la relación entre los nombres de dominio y las direcciones IP de los equipos de una red.
+Servidor DHCP: este dispone de una rango de direcciones con el cual, asigna automáticamente los parámetros de configuración de red IP a las maquinas cliente cuando estas realizan una solicitud.
+Servidor FTP: su función es permitir el intercambio de ficheros entre equipos, normalmente su aplicación va muy ligada a los servidores Web.
