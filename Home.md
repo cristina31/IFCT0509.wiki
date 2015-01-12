@@ -12,9 +12,21 @@ Las direcciones IP (siglas de Internet Protocol) son etiquetas numéricas utiliz
 
 ### ¿QUÉ ES FQDN?
 En inglés, **Fully Qualified Domain Name**. Nombre de Dominio Totalmente Calificado. Nombre completo de un sistema y no solo el nombre del sistema. Un nombre de dominio inequívoco que especifica la ubicación exacta de un equipo dentro de la jerarquía del dominio. El nombre de dominio completo de un equipo específico o host en Internet. El FQDN consta de dos partes: el nombre de host y el nombre de dominio. Por ejemplo, "panamacom" es un nombre de sistema y "panamacom.com" es un **FQDN**
+
+
 [FQDN] (http://es.wikipedia.org/wiki/FQDN)
 
 ###ENUMERAR SERVICIOS DE INTERNET
+
+**Tipos de servidores:**
+
+servidor de base de datos
+servidor de archivos
+servidor de correo
+servidor de impresion
+servidor web
+servidor de juego
+servidor de aplicaciones
 
 
 ###¿QUÉ ES UN SERVIDOR Y UN CLIENTE?
