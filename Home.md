@@ -20,13 +20,16 @@ En inglés, **Fully Qualified Domain Name**. Nombre de Dominio Totalmente Califi
 
 **Tipos de servidores**:
 
-servidor de base de datos
-servidor de archivos
-servidor de correo
-servidor de impresion
-servidor web
-servidor de juego
-servidor de aplicaciones
+1. Base de datos
+2. De archivos
+3. De correo
+4. De impresión
+5. De web
+6. De juego
+7. De aplicaciones
+
+***
+
 
 
 ###¿QUÉ ES UN SERVIDOR Y UN CLIENTE?
