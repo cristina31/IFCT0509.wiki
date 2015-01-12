@@ -45,9 +45,9 @@ Un **servidor**, es un ordenador que está al “servicio” de otras máquinas,
 
 Un servidor es un equipo informático que forma parte de una red y provee servicios a otros equipos cliente.
 
-Se denomina __servidor dedicado__, aquel que dedica todos sus recursos a atender solicitudes de los equipos cliente.
+Se denomina servidor dedicado, aquel que dedica todos sus recursos a atender solicitudes de los equipos cliente.
 
-Sin embargo un __servidor compartido__ es aquel que no dedica todos sus recursos a servir las peticiones de los clientes, sino que también es utilizado por un usuario para trabajar de forma local.
+Sin embargo un servidor compartido es aquel que no dedica todos sus recursos a servir las peticiones de los clientes, sino que también es utilizado por un usuario para trabajar de forma local.
 
 Existen gran cantidad de tipos de servidores o roles que estos pueden desempeñar. En la siguiente relación enumeramos algunos de los más comunes.
 
