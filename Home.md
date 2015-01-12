@@ -5,7 +5,7 @@ Las direcciones IP (siglas de Internet Protocol) son etiquetas numéricas utiliz
 IP Pública es la que tiene asignada cualquier equipo o dispositivo conectado de forma directa a internet. Las direcciones IP públicas son aquellas que permiten que cada dispositivo conectado a una red pueda ser identificado.
 
 IP Privada es la que se utiliza para indentificar equipos o dispositivos dentro de una red doméstica o privada. Están aisladas. Cuándo se crea una red de trabajo local (LAN, Local Area Network) en la que se conectan diversos ordenadores y dispositivos entre sí, están formando una red privada. Dentro de esta red cada dispositivo conectado dispone de una dirección IP para poder ser reconocido dentro de la red y así poder compartir información y recursos. Los dispositivos de esta red no se comunican con los dispositivos de otra red directamente, por lo que varias redes pueden utilizar las mismas direcciones IP internas, estas son IP privadas. 
-[imagen de esquema IP] (https://curiosoando.com/wp-content/uploads/2013/06/esquema_IP_privadas_e_IP_publicas.png)
+![imagen de esquema IP] (https://curiosoando.com/wp-content/uploads/2013/06/esquema_IP_privadas_e_IP_publicas.png)
 
 ### ¿QUÉ ES FQDN?
 
