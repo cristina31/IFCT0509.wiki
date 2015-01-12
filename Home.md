@@ -6,4 +6,4 @@ IP Privada es la que se utiliza para indentificar equipos o dispositivos dentro 
 
 ### ¿QUÉ ES FQDN?
 
-
+[FQDN] (http://es.wikipedia.org/wiki/FQDN)
