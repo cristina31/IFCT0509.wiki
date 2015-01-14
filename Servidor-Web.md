@@ -1,4 +1,4 @@
-1.¿Qué es apache, mysql, php?
+1. ¿Qué es apache, mysql, php?
 
 2. ¿Qué es lamp, wamp, mamp?
 
