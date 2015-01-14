@@ -5,6 +5,9 @@ Seguiremos los siguientes pasos:
 
 sudo apt-get update
 
+
+cat/etc/apt/sources.list
+
 #actualizar paquetes 
 
 sudo apt-get upgrade
