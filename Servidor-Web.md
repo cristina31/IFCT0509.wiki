@@ -1,7 +1,8 @@
 1. ¿Qué es apache, mysql, php?
 
-**Apache** es el Servidor Web más utilizado, líder con el mayor número de instalaciones a nivel mundial muy por delante de otras soluciones como el IIS (Internet Information Server) de Microsoft. Apache es un proyecto de código abierto y uso gratuito, multiplataforma (hay versiones para todos los sistemas operativos más importantes), muy robusto y que destaca por su seguridad y rendimiento.
-Una de las ventajas más grandes de Apache, es que es un servidor web multiplataforma, es decir, puede trabajar con diferentes sistemas operativos y mantener su excelente rendimiento.
+**Apache** es el Servidor Web más utilizado, líder con el mayor número de instalaciones a nivel mundial muy por delante de otras soluciones como el IIS (Internet Information Server) de Microsoft. Apache es un proyecto de código abierto y uso gratuito, multiplataforma (Se puede instalar en muchos sistemas operativos, es compatible con Windows, Linux y MacOS), muy robusto y que destaca por su seguridad (soporte de seguridad SSL y TLS) y rendimiento (Capacidad de manejar más de un millón de visitas/día).
+Una de las ventajas más grandes de Apache, es que es un servidor web multiplataforma, es decir, puede trabajar con diferentes sistemas operativos y mantener su excelente rendimiento. Con muy alta aceptación en la red y muy popular, hace que muchos programadores de todo el mundo contribuyan constantemente con mejoras, que están disponibles para cualquier persona que use el servidor web y hace que Apache se actualice constantemente.
+ 
 
 **MySQL** es un sistema de gestión de bases de datos relacional, multihilo y multiusuario. Para que se entienda bien el concepto pondremos un ejemplo. Cuando tú tienes, una página web, lo que tienes es un código que al abrir la URL de tu página web tu navegador lee y lo convierte en algo visual entendible para nosotros. Este código se ayuda en el caso de las páginas web de los estilos CSS para darle una parte visual, de la programación PHP (en este ejemplo) para generar acciones y procesar un contenido que tiene que estar almacenado de una forma. Es aquí donde entran las bases de datos, en el caso de las webs uno de los gestores más utilizados es MYSQL, un sistema que nos permite a través de una serie de sentencias, tener una información almacenada en una base de datos recuperarla en el momento en el que la necesitemos de una forma eficiente y rápida.
 [tutorial Bases de datos en MySQL] (http://ocw.uoc.edu/computer-science-technology-and-multimedia/bases-de-datos/bases-de-datos/P06_M2109_02151.pdf)
@@ -14,7 +15,7 @@ Su sintaxis es muy similar a la del ASP, pues el código PHP va incrustado dentr
 <?php print "Hola, novatos de la programación!";?> 
 Que al ser ejecutado en el servidor nos imprimiría dentro del código HTML la frase:
 
-Hola,novatos de la programación!
+Hola, novatos de la programación!
 
 PHP ofrece una solución simple y universal para las paginaciones dinámicas del Web de fácil programación. Su diseño elegante lo hace perceptiblemente más fácil de mantener y ponerse al día Debido a su amplia distribución PHP está perfectamente soportado por una gran comunidad de desarrolladores.
 Como producto de código abierto, PHP goza de la ayuda de un gran grupo de programadores, permitiendo que los fallos de funcionamiento se encuentren y se reparan rápidamente. El código se pone al día continuamente con mejoras y extensiones de lenguaje para ampliar las capacidades de PHP. 
