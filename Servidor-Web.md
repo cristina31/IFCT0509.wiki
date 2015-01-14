@@ -35,7 +35,7 @@ MySQL/MariaDB, el gestor de bases de datos;
 Perl, PHP, o Python, los lenguajes de programación.
 La combinación de estas tecnologías es usada principalmente para definir la infraestructura de un servidor web, utilizando un paradigma de programación para el desarrollo.
 A pesar de que el origen de estos programas de código abierto no han sido específicamente diseñado para trabajar entre sí, la combinación se popularizó debido a su bajo coste de adquisición y ubicuidad de sus componentes (ya que vienen pre-instalados en la mayoría de las distribuciones linux). Cuando son combinados, representan un conjunto de soluciones que soportan servidores de aplicaciones.
-¡[image](http://www.adminso.es/images/9/95/U6_2_figura1.gif)
+![image](http://www.adminso.es/images/9/95/U6_2_figura1.gif)
 
 **WAMP** es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
