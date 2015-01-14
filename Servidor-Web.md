@@ -27,6 +27,8 @@ PHP es la opción natural para los programadores en máquinas con Linux que ejec
 
 ##2. ¿Qué es lamp, wamp, mamp?
 
+![image](http://1.bp.blogspot.com/-HaWrslj6HI4/Upx6vZTP92I/AAAAAAAAC1c/qq5-U2cavKo/s1600/lamp_wamp_mamp.gif)
+
 **LAMP** es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
 
 Linux, el sistema operativo; En algunos casos también se refiere a LDAP.
@@ -35,6 +37,7 @@ MySQL/MariaDB, el gestor de bases de datos;
 Perl, PHP, o Python, los lenguajes de programación.
 La combinación de estas tecnologías es usada principalmente para definir la infraestructura de un servidor web, utilizando un paradigma de programación para el desarrollo.
 A pesar de que el origen de estos programas de código abierto no han sido específicamente diseñado para trabajar entre sí, la combinación se popularizó debido a su bajo coste de adquisición y ubicuidad de sus componentes (ya que vienen pre-instalados en la mayoría de las distribuciones linux). Cuando son combinados, representan un conjunto de soluciones que soportan servidores de aplicaciones.
+
 ![image](http://www.adminso.es/images/9/95/U6_2_figura1.gif)
 
 **WAMP** es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
