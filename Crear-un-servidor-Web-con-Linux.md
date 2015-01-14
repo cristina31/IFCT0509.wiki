@@ -5,9 +5,6 @@ Seguiremos los siguientes pasos:
 
 sudo apt-get update
 
-
-cat/etc/apt/sources.list
-
 #actualizar paquetes 
 
 sudo apt-get upgrade
@@ -19,3 +16,5 @@ sudo apt-get install apache2
 #comprobar nuestra ip
 
 ifconfig
+
+cat/etc/apt/sources.list Nos muestra todas las líneas de paquetes instalados
