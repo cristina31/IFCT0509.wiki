@@ -25,7 +25,35 @@ PHP es la opción natural para los programadores en máquinas con Linux que ejec
 [Tutorial básico del programador web: PHP desde cero (150 horas)](http://www.aprenderaprogramar.com/index.php?option=com_content&view=category&id=70&Itemid=193)
 
 
-2. ¿Qué es lamp, wamp, mamp?
+##2. ¿Qué es lamp, wamp, mamp?
+
+LAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
+
+Linux, el sistema operativo; En algunos casos también se refiere a LDAP.
+Apache, el servidor web;
+MySQL/MariaDB, el gestor de bases de datos;
+Perl, PHP, o Python, los lenguajes de programación.
+La combinación de estas tecnologías es usada principalmente para definir la infraestructura de un servidor web, utilizando un paradigma de programación para el desarrollo.
+A pesar de que el origen de estos programas de código abierto no han sido específicamente diseñado para trabajar entre sí, la combinación se popularizó debido a su bajo coste de adquisición y ubicuidad de sus componentes (ya que vienen pre-instalados en la mayoría de las distribuciones linux). Cuando son combinados, representan un conjunto de soluciones que soportan servidores de aplicaciones.
+
+
+WAMP es el acrónimo usado para describir un sistema de infraestructura de internet que usa las siguientes herramientas:
+
+Windows, como sistema operativo;
+Apache, como servidor web;
+MySQL, como gestor de bases de datos;
+PHP (generalmente), Perl, o Python, como lenguajes de programación.
+El uso de un WAMP permite servir páginas html a internet, además de poder gestionar datos en ellas. Al mismo tiempo, un WAMP proporciona lenguajes de programación para desarrollar aplicaciones web.
+
+El acrónimo MAMP se refiere al conjunto de programas software comúnmente usados para desarrollar sitios web dinámicos sobre sistemas operativos Apple Macintosh, MAC OS X.
+
+- Mac OS X: Sistema operativo.
+
+- Apache: Servidor Web.
+
+- MySQL: Sistema Gestor de Bases de Datos.
+
+- PHP, Perl ó Python, lenguajes de programación usados para la creación de sitios web.
 
 3. Enumera lenguajes de programación para desarrollar webs
 
