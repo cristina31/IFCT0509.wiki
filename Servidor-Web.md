@@ -1,5 +1,7 @@
 ##1. ¿Qué es apache, mysql, php?
 
+![apache] (http://blog.monitis.com/wp-content/uploads/2011/07/apache1.gif)
+
 **Apache** es el Servidor Web más utilizado, líder con el mayor número de instalaciones a nivel mundial muy por delante de otras soluciones como el IIS (Internet Information Server) de Microsoft. Apache es un proyecto de código abierto y uso gratuito, multiplataforma (Se puede instalar en muchos sistemas operativos, es compatible con Windows, Linux y MacOS), muy robusto y que destaca por su seguridad (soporte de seguridad SSL y TLS) y rendimiento (Capacidad de manejar más de un millón de visitas/día).
 Una de las ventajas más grandes de Apache, es que es un servidor web multiplataforma, es decir, puede trabajar con diferentes sistemas operativos y mantener su excelente rendimiento. Con muy alta aceptación en la red y muy popular, hace que muchos programadores de todo el mundo contribuyan constantemente con mejoras, que están disponibles para cualquier persona que use el servidor web y hace que Apache se actualice constantemente.
  
