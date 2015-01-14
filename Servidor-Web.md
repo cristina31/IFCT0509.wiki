@@ -70,7 +70,7 @@ Actualmente existen diferentes lenguajes de programación para desarrollar en la
 
 Lenguajes de programación para la web dinámicos, que permiten interactuar con los usuarios y utilizaran sistemas de Bases de Datos. A continuación daremos una introducción a los diferentes lenguajes de programación para la web.
 
-1. Lenguaje HTML
+_# 1. Lenguaje HTML_
 
 Desde el surgimiento de internet se han publicado sitios web gracias al lenguaje HTML. Es un lenguaje estático para el desarrollo de sitios web (acrónimo en inglés de HyperText Markup Language, en español Lenguaje de Marcas Hipertextuales). Desarrollado por el World Wide Web Consortium (W3C). Los archivos pueden tener las extensiones (htm, html).
 
@@ -82,14 +82,14 @@ Archivos pequeños.
 Despliegue rápido.
 Lenguaje de fácil aprendizaje.
 Lo admiten todos los exploradores.
-Desventajas:
-
+_# Desventajas:_
 Lenguaje estático.
 La interpretación de cada navegador puede ser diferente.
 Guarda muchas etiquetas que pueden convertirse en “basura” y dificultan la corrección.
 El diseño es más lento.
 Las etiquetas son muy limitadas.
-Lenguaje Javascript
+
+_# 2. Lenguaje Javascript_
 
 Este es un lenguaje interpretado, no requiere compilación. Fue creado por Brendan Eich en la empresa Netscape Communications. Utilizado principalmente en páginas web. Es similar a Java, aunque no es un lenguaje orientado a objetos, el mismo no dispone de herencias. La mayoría de los navegadores en sus últimas versiones interpretan código Javascript.
 
