@@ -33,7 +33,8 @@ desactivar casilla de actualización
 ![2](http://grabilla.com/05110-7efff63c-1755-4d7d-bf1e-b6d12857f7dd.png)
 
 ![3](http://grabilla.com/05110-58d93879-20d1-48b6-a1b0-a400460c85d5.png)
-http://grabilla.com/05110-71ee99c5-335d-4ce3-b596-2f47f43afa7c.html
+![p](http://grabilla.com/05110-71ee99c5-335d-4ce3-b596-2f47f43afa7c.png)
+![q](http://grabilla.com/05110-71ee99c5-335d-4ce3-b596-2f47f43afa7c.png)
 
 http://grabilla.com/05110-08b457d2-eb50-43e1-821f-38d551cfb0fe.html
 
