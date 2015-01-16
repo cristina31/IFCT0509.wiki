@@ -39,3 +39,26 @@ Reservado dinámicamente.
 ![particionadodiscos](http://grabilla.com/05110-13fef6f7-93f3-45cc-902a-c95d186f54b2.png)
 
 ![particionadodiscos2](http://grabilla.com/05110-43314765-1554-4532-9ec8-1acf84da9f2a.html)
+
+![particionadodiscos3](http://grabilla.com/05110-d6fffd57-f58b-4a51-b4ec-5f3364d6273a.png)
+
+![particionadodiscos4](http://grabilla.com/05110-9e503bba-ccaa-401a-a14d-9f906db38e57.png)
+
+![particionadodiscos5](http://grabilla.com/05110-2722fb59-2477-4f45-8d4d-491fc3bbdd5a.png)
+
+![proxy](http://grabilla.com/05110-00713e4e-4479-4b97-9ab1-961f79828d25.png)
+
+![manual](http://grabilla.com/05110-9af402c7-924b-4b8d-9f0c-3c9da4fe83f1.png)
+
+![pulsarQ](http://grabilla.com/05110-a0d99e3a-c6bb-4204-8296-4fa695c7c003.png)
+
+![YES](http://grabilla.com/05110-4e6ba4c9-4365-4c8e-b0db-9759b9a8e7b6.png)
+
+![seleccionando](http://grabilla.com/05110-1e022c37-336b-4d1c-a428-f43ce6d0ff22.png)
+
+![arranque](http://grabilla.com/05110-8bf721a4-0476-4c4a-8050-03eabb694352.png)
+
+![terminar](http://grabilla.com/05110-b6e709aa-c72e-4c07-abaa-d954e24f7e33.png)
+
+
+
