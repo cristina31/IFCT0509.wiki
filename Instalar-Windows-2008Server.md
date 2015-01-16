@@ -33,6 +33,20 @@ desactivar casilla de actualización
 ![2](http://grabilla.com/05110-7efff63c-1755-4d7d-bf1e-b6d12857f7dd.png)
 
 ![3](http://grabilla.com/05110-58d93879-20d1-48b6-a1b0-a400460c85d5.png)
+http://grabilla.com/05110-71ee99c5-335d-4ce3-b596-2f47f43afa7c.html
+
+http://grabilla.com/05110-08b457d2-eb50-43e1-821f-38d551cfb0fe.html
+
+http://grabilla.com/05110-3e9a6d4d-8281-433f-b1ea-f0c387d52cf4.html
+http://grabilla.com/05110-a2995900-85ec-4497-9f31-ae8e98c67cfc.html
+
+http://grabilla.com/05110-8648f468-1c6e-4569-b952-f1cf0cea751a.html
+
+http://grabilla.com/05110-bd9d6132-3226-46dd-9e61-61af912fe521.html
+
+http://grabilla.com/05110-c601e60b-16ee-445d-a18d-a095a87ff15a.html
 
 ![h](http://grabilla.com/05110-744f610d-a558-466c-9fa6-0abe4accc5b7.png)
 ![i](http://grabilla.com/05110-53c88452-de56-4389-9bae-28869370a6e1.png)
+
+http://grabilla.com/05110-10414f5d-e8ab-413b-a52d-fad5b911f0c5.png
