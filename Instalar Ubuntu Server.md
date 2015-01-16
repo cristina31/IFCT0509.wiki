@@ -30,3 +30,12 @@ Reservado dinámicamente.
 
 ![nombreusuario](http://grabilla.com/05110-3a9f0def-1d8d-4674-8bb2-f85665986702.png)
 
+![contraseña](http://grabilla.com/05110-86958343-fcde-4c64-a78d-5dc1a1d2c13e.png)
+
+![cifrarcarpeta](http://grabilla.com/05110-b9231a12-1d46-4dc8-80ee-67fe67ba8a39.png)
+
+![reloj](http://grabilla.com/05110-bd1463ad-86fa-4aa1-a3fc-d4495a3feb29.png)
+
+![particionadodiscos](http://grabilla.com/05110-13fef6f7-93f3-45cc-902a-c95d186f54b2.png)
+
+![particionadodiscos2](http://grabilla.com/05110-43314765-1554-4532-9ec8-1acf84da9f2a.html)
