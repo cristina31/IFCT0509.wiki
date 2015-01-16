@@ -16,4 +16,8 @@ Reservado dinámicamente.
 
 ![maquinacreada](http://grabilla.com/05110-78c8c23a-97f9-43b8-807d-e256b427a66d.html)
 
-http://grabilla.com/05110-747e8756-e98b-404c-971d-67a57c6e68e8.png
+![instalando](http://grabilla.com/05110-747e8756-e98b-404c-971d-67a57c6e68e8.png)
+
+![aceptando](http://grabilla.com/05110-65169be1-36af-498d-8ea6-066d0c04cf66.png)
+
+![instalarUbuntu](http://grabilla.com/05110-06006432-f21f-45c1-b3dd-3f2d3f3674a1.png)
