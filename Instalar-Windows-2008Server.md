@@ -16,3 +16,17 @@ Abrir Oracle VM VirutalBox Administrador
 
 ![4](http://grabilla.com/05110-89234c2e-9314-4024-b1de-1ab14155a3d8.png)
 
+![instalar](http://grabilla.com/05110-18b2ddf5-11bf-4e73-914d-e9371a661e32.png)
+
+![poner clave](http://grabilla.com/05110-c4f2224b-62b0-47e4-8c91-5191d80a782b.png)
+desactivar casilla de actualización
+
+![sistemaoperativo](http://grabilla.com/05110-aa418854-db43-4504-9c0c-c6688dcd1695.png)
+
+![1](http://grabilla.com/05110-0dc13f84-2777-4afa-a500-4d2d7974302a.png)
+
+![2](http://grabilla.com/05110-7efff63c-1755-4d7d-bf1e-b6d12857f7dd.png)
+
+![3](http://grabilla.com/05110-58d93879-20d1-48b6-a1b0-a400460c85d5.png)
+
+
