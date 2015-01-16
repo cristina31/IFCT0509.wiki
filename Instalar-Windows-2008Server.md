@@ -45,9 +45,13 @@ desactivar casilla de actualización
 
 ![v](http://grabilla.com/05110-c601e60b-16ee-445d-a18d-a095a87ff15a.png)
 
+![conexión area local](http://grabilla.com/05110-ba001e2d-deca-4447-b4c7-78bb2857c125.png)
+
+![estadoconexion](http://grabilla.com/05110-07b9bb13-88c9-4e1e-ba5f-a8f1677ebdfa.png)
+
 
 ![w](http://grabilla.com/05110-744f610d-a558-466c-9fa6-0abe4accc5b7.png)
-![x](http://grabilla.com/05110-53c88452-de56-4389-9bae-28869370a6e1.png)
+
 
 ![ip](http://grabilla.com/05110-57ad451c-5e86-4973-84ba-aba4d754674d.png)
 
