@@ -13,3 +13,6 @@ ifconfig
 ```
 
 cat/etc/apt/sources.list Nos muestra todas las líneas de paquetes instalados
+
+whois (aplicación para saber quien es el propietario de un dominio, fecha de creación y actualización)
+wget ¿?
