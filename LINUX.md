@@ -239,9 +239,11 @@ NTFS 5 (NT File System 5). Es el actual sistema de archivos que utilizan Windows
 Sistema de Archivos Extendido 3 (ext3fs). Es el sistema archivos más utilizado en distribuciones GNU/Linux. El espacio en ext3 está dividido en bloques, y los grupos organizados en bloques. Esto se hace para reducir la fragmentación externa y reducir en consecuencia, al mínimo el número de búsquedas de disco cuando se lee una gran cantidad de datos consecutivos. Es, por tanto, uno de los más eficientes y flexibles sistemas de archivos. Se puede acceder desde Linux, permite hasta 256 caracteres en los nombres de los archivos, el tamaño máximo de un volumen es de 32 TB y el tamaño máximo de un archivo es de 2 TB. Distingue entre mayúsculas y minúsculas en los nombres de archivos / directorios.
 Sistema de Archivos Extendido 4 (ext4fs). Es uno de los más eficientes y flexibles sistemas de archivos como el anterior. Se puede acceder desde Linux, es compatible con ext3, permite hasta 256 caracteres en los nombres de los archivos, el tamaño máximo de un volumen es de 1 EB y el tamaño máximo de un archivo es de 16 TB. Distingue entre mayúsculas y minúsculas en los nombres de archivos / directorios.
 Cada partición tendrá un sistema de archivos dependiente del sistema operativo que vas a instalar. Así Windows 98 utiliza FAT 16 o FAT32, Windows XP y 7 puede utilizar los anteriores y además NTFS, y GNU/Linux utiliza principalmente ext4, ext3, ext2, reiserfs, etc.
+
+
 ¿Cuál es el particionado recomendado?
 
-Ubuntu 12.04 - disco duro y particionesTodo va a depender de los sistemas operativos que vayas a instalar pero te indicamos el particionado recomendado para aquellos ordenadores que van a disponer de un sistema Windows además de un sistema GNU/Linux como puede ser Ubuntu 12.04.
+Ubuntu 12.04 - disco duro y particiones. Todo va a depender de los sistemas operativos que vayas a instalar pero te indicamos el particionado recomendado para aquellos ordenadores que van a disponer de un sistema Windows además de un sistema GNU/Linux como puede ser Ubuntu 12.04.
 
 Cuando deseas instalar varios sistemas operativos en un mismo disco duro no puedes hacerlo así sin más. Debes saber que cada sistema operativo tendrá que estar alojado en una partición del disco distinta y que existirá un gestor de arranque que se encargará de que puedas elegir qué sistema operativo deseas utilizar cuando inicies o arranques el equipo.
 
