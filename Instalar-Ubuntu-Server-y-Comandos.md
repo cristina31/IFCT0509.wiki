@@ -61,4 +61,27 @@ Reservado dinámicamente.
 ![terminar](http://grabilla.com/05110-b6e709aa-c72e-4c07-abaa-d954e24f7e33.png)
 
 
+Órdenes comunes
 
+Ver directorios: - ls
+El comando ls (LiSta) muestra los archivos diferenciados por colores y texto con formato
+
+Crear directorios: - mkdir (nombre del directorio)
+El comando mkdir (del inglés MaKeDIRectory) crea un directorio.
+
+Cambiar de Directorio: - cd (/directorio/ubicación)
+El comando cd (Cambiar de Directorio) cambia de su directorio actual a cualquier directorio especificado.
+
+Copiar Archivos/Directorios: - cp (nombre de archivo o directorio de origen) (directorio o archivo de destino)
+La orden cp (CoPiar) copia los archivos que usted especifique. La orden cp -r copia cualquier directorio que usted especifique.
+
+Eliminar Archivos/Directorios: -rm (el nombre del archivo o directorio).
+El comando rm (del Inglés ReMove, eliminar) borra el fichero con el nombre especificado. El comando rm -r borra el directorio especificado junto con todo su contenido.
+
+Mover/Renombrar Archivos/Directorios: -mv (archivo o directorio)
+El comando mv (MoVer) mueve/renombra el archivo o directorio especificado.
+
+Buscar Archivos/Directorios: - locate (nombre del archivo o directorio)
+El comando locate busca cualquier archivo especificado. Emplea un índice de los archivos que hay en su sistema para acelerar la búsqueda. Para actualizar este índice, ejecute el comando sudo updatedb. Este comando se ejecuta de manera automática cada día si deja su ordenador encendido. Para ejecutarlo se requieren privilegios de administrador (véase “Usuario "root" y sudo”).
+
+También puede emplear comodines para encontrar uno o mas archivos, como "*" (para todos los archivos) o "?" (para encontrar un caracter).
