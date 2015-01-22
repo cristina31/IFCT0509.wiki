@@ -85,3 +85,5 @@ Buscar Archivos/Directorios: - locate (nombre del archivo o directorio)
 El comando locate busca cualquier archivo especificado. Emplea un índice de los archivos que hay en su sistema para acelerar la búsqueda. Para actualizar este índice, ejecute el comando sudo updatedb. Este comando se ejecuta de manera automática cada día si deja su ordenador encendido. Para ejecutarlo se requieren privilegios de administrador (véase “Usuario "root" y sudo”).
 
 También puede emplear comodines para encontrar uno o mas archivos, como "*" (para todos los archivos) o "?" (para encontrar un caracter).
+
+![comandos ubuntu](http://grabilla.com/05116-f4fac34f-67f2-4087-905f-efc9be75eb85.png)
