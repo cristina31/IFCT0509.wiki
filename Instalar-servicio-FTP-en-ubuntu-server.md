@@ -1,0 +1,13 @@
+Instalar servicio FTP en ubuntu server
+"$ sudo apt-get install vsftpd
+$ sudo cp /etc/vsftpd.conf /etc/vsftpd.old   # copia de seguridad
+Editar /etc/vsftpd.conf y cambiar las siguientes lineas:
+
+# desconectar usuario  anónimo
+anonymous_user=NO
+# los usuarios pueden escribir
+write_enable=YES
+# los usuarios solo ven su carpeta
+local_umask=022 
+# solo accede a su carpeta personal
+chroot_local_user=YES"
