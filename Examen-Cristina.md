@@ -63,9 +63,15 @@ instalo, pongo la ip, nombre servidor y contraseña y no me deja conectarme
 
 Voy a Putty y dentro de etc hago sudo nano vsftpd.conf
 
-tengo que descomentar la línea  local_enable=YES
+tengo que descomentar la línea  local_enable=NO
 Grabo con Ctr O y salgo con Ctr X
+Hay que reiniciar.
+sudo service vsftpd restart
 
+compruebo desde home con ls que esta servidor-1 
+
+
+Desde filezilla voy a crear prueba.txt dentro de FTP 
 
 
 
