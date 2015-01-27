@@ -24,6 +24,10 @@ sudo apt-get update
 sudo apt-get install apache2
 hacemos ifconfig para ver la IP y confirmamos en el navegador que Apache está bien instalado.
 
+Ahora instalaremos MySQL
+
+sudo apt-get install mysql-server
+
 
 
 
