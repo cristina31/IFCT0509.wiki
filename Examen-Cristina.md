@@ -20,11 +20,17 @@ Pulsar Q, seleccionar Yes. Arranque Si. Continuar.
 
 hacer un update y un upgrade para que nos actualice el programa
 
-```bash $sudo apt-get update
+```bash 
+$sudo apt-get update
+
 $sudo apt-get upgrade
+
 $sudo apt-get install apache2
+
 (No olvidar poner la máquina en modo (Bridge) adaptador puente, en lugar de NAT) 
+
 y reiniciamos la máquina 
+
 $sudo reboot para que acepte los cambios.```
 
 Ponemos ifconfig en el servidor para ver la ip  y la ponemos en nuestro navegador, aparecerá la página de Apache, así sabemos que está bien instalado 
