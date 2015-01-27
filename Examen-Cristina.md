@@ -9,7 +9,7 @@ Nombre Servidor Ubuntu, usuario servidor-1, contraseña la misma.
 No cifrar, zona Si, Guiado Aceptar, Proxy se deja en blanco, sin actualizaciones.
 Programas a instalar. Open SSHserver y LAMP Server.
 
-Si me da error, instalar paquetes manualmente.
+Cómo me da error, voy a instalar paquetes manualmente.
 Pulsar Q, seleccionar Yes. Arranque Si. Continuar.
 
 (No olvidar poner la máquina en modo Bridge)
