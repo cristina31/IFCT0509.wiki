@@ -14,4 +14,17 @@ Pulsar Q, seleccionar Yes. Arranque Si. Continuar.
 
 (No olvidar poner la máquina en modo Bridge)
 
+Vamos a instalar OpenSSH
+
+sudo apt-get install openssh-server
+
+Vamos a instalar LAMP
+Primero instalaremos Apache 
+sudo apt-get update
+sudo apt-get install apache2
+hacemos ifconfig para ver la IP y confirmamos en el navegador que Apache está bien instalado.
+
+
+
+
 
