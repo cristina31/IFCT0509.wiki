@@ -102,8 +102,11 @@ $sudo nano vsftpd.conf
 Modificamos las siguientes lineas
 ```bash 
 anonimous_enable=NO Hay que decir NO para deshabilitar usuarios anónimos 
+
 write_enable=YES Decir SI para que los usuarios puedan subir y descargar archivos
+
 local_umask=022 los usuarios verán solo su carpeta y no podrán navegar libremente por el sistema.
+
 chroot_local_user=NO Ayuda a que cada usuario acceda solo a su carpeta personal
 ```
 Guardamos el nuevo archivo con Ctr-X, le decimos que SI y pulsamos intro.
