@@ -27,6 +27,21 @@ hacemos ifconfig para ver la IP y confirmamos en el navegador que Apache está b
 Ahora instalaremos MySQL
 
 sudo apt-get install mysql-server
+nos pide contraseña (he puesto la misma en mayúsculas) 
+
+Y por último instalamos  PHP.
+sudo apt-get install php5
+
+actualizamos con sudo apt-get update y reiniciamos la máquina.
+
+Vamos a comprobar que existe el archivo index.html
+cd / para ir a la raiz
+cd var
+ls
+y vemos www que es la raiz del servidor
+cd www
+ls
+y comprobamos que existe index.html
 
 
 
