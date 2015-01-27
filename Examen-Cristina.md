@@ -48,10 +48,11 @@ Esto nos asegura la instalación y hay que responder lo siguiente
 ¿Cambiar la contraseña root?  N
 ¿Quitar a los usuarios anónimos? S
 ¿Prohibir el login remoto del root? S
-¿Quitar la base test y su acceso? S
+¿Quitar la base tst y su acceso? S
 ¿Recargar los privilegios? S
  mysql -u root -p
-Para comprobar que está correcto, nos pedirá la contraseña de mysql y saldremos escribiendo "quit"
+Para comprobar que está correcto, nos pedirá la contraseña de mysql 
+y saldremos escribiendo "quit"
 ```
 
 Vamos a instalar** OpenSSH**
@@ -67,10 +68,12 @@ modificamos el archivo dir.conf que se encuentra en etc/apache2/mods-enabled/  c
 sudo nano /etc/apache2/mods-enabled/dir.conf 
 para pasar index.php al principio delante de index.html
 
-Reiniciamos apache con sudo service apache2 restart
-
-actualizamos con sudo apt-get update y reiniciamos la máquina.
-
+Reiniciamos apache con 
+```bash 
+$sudo service apache2 restart
+actualizamos con 
+$sudo apt-get update y reiniciamos la máquina.
+```
 
 Ahora vamos a ejecutar** Putty **que nos permite conectarnos a través de SSH al servidor.
 
@@ -83,7 +86,9 @@ $sudo apt-get install vsftpd
 me pide password, lo pongo y ahora voy a configurarlo.
 
 cd / 
-los archivos de configuración están en etc, asi que con cd etc voy y con ls veo el archivo vsftpd.conf
+los archivos de configuración están en etc, asi que con cd etc voy 
+
+y con ls veo el archivo vsftpd.conf
 
 Para tener una copia de seguridad del archivo antes de modificarlo, ejecuto el comando 
 
@@ -91,13 +96,16 @@ $sudo cp vsftpd.conf vsftpd.old
 
 ls y compruebo que se ha realizado la copia 
 
-Ahora edito la configuración con sudo nano vsftpd.conf
+Ahora edito la configuración con 
+$sudo nano vsftpd.conf
 
 Modificamos las siguientes lineas
+```bash 
 anonimous_enable=NO Hay que decir NO para deshabilitar usuarios anónimos 
 write_enable=YES Decir SI para que los usuarios puedan subir y descargar archivos
 local_umask=022 los usuarios verán solo su carpeta y no podrán navegar libremente por el sistema.
 chroot_local_user=NO Ayuda a que cada usuario acceda solo a su carpeta personal
+```
 Guardamos el nuevo archivo con Ctr-X, le decimos que SI y pulsamos intro.
 A continuación reiniciamos la máquina con sudo service vsftpd restart.
 
@@ -112,7 +120,7 @@ Hay que reiniciar.
 sudo service vsftpd restart
 
 Sale otro error, vuelvo a editar y desactivar la línea de login 
-#Chroot_list_enable =Yes
+#  Chroot_list_enable =Yes
 
 Vuelvo a reiniciar. 
 Crear en Filezilla prueba.txt dentro del FTP
