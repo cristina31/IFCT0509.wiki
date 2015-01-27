@@ -55,6 +55,18 @@ los archivos de configuración están en etc, asi que con cd etc voy y con ls ve
 Para tener una copia de seguridad del archivo antes de modificarlo, ejecuto el comando 
 sudo cp vsftpd.conf vsftpd.old
 ls y compruebo que se ha realizado la copia 
+ahora edito la configuración con sudo nano vsftpd.conf
+A continuación reiniciamos la máquina con sudo /etc  init.d  vsftpd restart el comando no funciona y sustituyo init.d por service y así ya me funciona.
+
+Ahora voy a utilizar FILEZILLA 
+instalo, pongo la ip, nombre servidor y contraseña y no me deja conectarme
+
+Voy a Putty y dentro de etc hago sudo nano vsftpd.conf
+
+
+
+
+
 
 
 
