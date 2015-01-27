@@ -38,9 +38,9 @@ Ponemos ifconfig en el servidor para ver la ip  y la ponemos en nuestro navegado
 
 Ahora instalaremos **MySQL**
 
-sudo apt-get install mysql-server php5-mysql
+```bash
+$sudo apt-get install mysql-server php5-mysql
 nos pide contraseña (he puesto la misma en mayúsculas) 
-```bash 
 $sudo mysql_install_db
 Esto nos instalará la base de datos
 $sudo mysql_secure_installation
@@ -51,7 +51,7 @@ Esto nos asegura la instalación y hay que responder lo siguiente
 ¿Quitar la base test y su acceso? S
 ¿Recargar los privilegios? S
  mysql -u root -p
-Para comprobar que esta correcto, nos pedirá la contraseña de mysql y saldremos escribiendo "quit"
+Para comprobar que está correcto, nos pedirá la contraseña de mysql y saldremos escribiendo "quit"
 ```
 
 Vamos a instalar** OpenSSH**
@@ -71,28 +71,27 @@ Reiniciamos apache con sudo service apache2 restart
 
 actualizamos con sudo apt-get update y reiniciamos la máquina.
 
-Vamos a comprobar que existe el archivo index.html
-cd / para ir a la raiz
-cd var
-ls
-y vemos www que es la raiz del servidor
-cd www
-ls
-cd html
-y comprobamos que existe index.html
-con el comando sudo nano index.html podemos editar el archivo html
 
 Ahora vamos a ejecutar** Putty **que nos permite conectarnos a través de SSH al servidor.
+
 Introducimos la IP, ponemos clave y contraseña.
 
-Instalo **vsftpd** con el comando sudo apt-get install vsftpd 
+Instalo **vsftpd** con el comando
+
+$sudo apt-get install vsftpd 
+
 me pide password, lo pongo y ahora voy a configurarlo.
+
 cd / 
 los archivos de configuración están en etc, asi que con cd etc voy y con ls veo el archivo vsftpd.conf
+
 Para tener una copia de seguridad del archivo antes de modificarlo, ejecuto el comando 
-sudo cp vsftpd.conf vsftpd.old
+
+$sudo cp vsftpd.conf vsftpd.old
+
 ls y compruebo que se ha realizado la copia 
-ahora edito la configuración con sudo nano vsftpd.conf
+
+Ahora edito la configuración con sudo nano vsftpd.conf
 
 Modificamos las siguientes lineas
 anonimous_enable=NO Hay que decir NO para deshabilitar usuarios anónimos 
@@ -137,7 +136,6 @@ Hacemos click en base de datos y creamos wordpres1
 Agregamos usuario wordpres1
 servidor localhost
 contraseña servidor-1
-
 
 
 
