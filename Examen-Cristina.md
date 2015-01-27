@@ -2,24 +2,29 @@ INSTALAR SERVIDOR LINUX CON NOMBRE DE EQUIPO Y USUARIO SERVIDOR-1
 
 INSTALAR LOS SERVICIOS SSH, APACHE, MYSQL, PHP,PHPMYADMIN, FTP E INSTALAR WORDPRESS.
 
-1.-Entramos en VirtualBox y creo nueva máquina. instalo Ubuntu 14.10  
+
+# 1.-Entramos en VirtualBox y creo nueva máquina. instalo Ubuntu 14.10  
 
 Nombre Servidor Ubuntu, usuario servidor-1, contraseña la misma.
 No cifrar, zona Si, Guiado Aceptar, Proxy se deja en blanco, sin actualizaciones.
 
-Programas a instalar. Open SSHserver y LAMP Server.
+
+# Programas a instalar. Open SSHserver y LAMP Server.
+
 
 Cómo me da error, voy a instalar paquetes manualmente.
 Pulsar Q, seleccionar Yes. Arranque Si. Continuar.
 
 **Primero** instalamos** Apache2**
+
+
 hacer un update y un upgrade para que nos actualice el programa
 
-$sudo apt-get update
+```bash $sudo apt-get update
 $sudo apt-get upgrade
 $sudo apt-get install apache2
 (No olvidar poner la máquina en modo (Bridge) adaptador puente, en lugar de NAT) y reiniciamos la máquina
- $sudo reboot para que acepte los cambios.
+ $sudo reboot para que acepte los cambios.```
  ponemos ifconfig en el servidor para ver la ip  y la ponemos en nuestro navegador, aparecerá la página de Apache, así sabemos que está bien instalado 
 
 Ahora instalaremos **MySQL**
