@@ -40,7 +40,7 @@ Ahora instalaremos **MySQL**
 
 sudo apt-get install mysql-server php5-mysql
 nos pide contraseña (he puesto la misma en mayúsculas) 
-
+```bash 
 $sudo mysql_install_db
 Esto nos instalará la base de datos
 $sudo mysql_secure_installation
@@ -52,6 +52,7 @@ Esto nos asegura la instalación y hay que responder lo siguiente
 ¿Recargar los privilegios? S
  mysql -u root -p
 Para comprobar que esta correcto, nos pedirá la contraseña de mysql y saldremos escribiendo "quit"
+```
 
 Vamos a instalar** OpenSSH**
 
@@ -136,7 +137,6 @@ Hacemos click en base de datos y creamos wordpres1
 Agregamos usuario wordpres1
 servidor localhost
 contraseña servidor-1
-
 
 
 
