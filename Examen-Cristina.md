@@ -41,7 +41,22 @@ ls
 y vemos www que es la raiz del servidor
 cd www
 ls
+cd html
 y comprobamos que existe index.html
+con el comando sudo nano index.html podemos editar el archivo html
+
+Ahora vamos a ejecutar Putty que nos permite conectarnos a través de SSH al servidor.
+Introducimos la IP, ponemos clave y contraseña.
+
+Instalo vsftpd con el comando sudo apt-get install vsftpd 
+me pide password, lo pongo y ahora voy a configurarlo.
+cd / 
+los archivos de configuración están en etc, asi que con cd etc voy y con ls veo el archivo vsftpd.conf
+Para tener una copia de seguridad del archivo antes de modificarlo, ejecuto el comando 
+sudo cp vsftpd.conf vsftpd.old
+ls y compruebo que se ha realizado la copia 
+
+
 
 
 
