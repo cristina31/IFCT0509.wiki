@@ -119,8 +119,8 @@ Grabo con Ctr O y salgo con Ctr X
 Hay que reiniciar.
 sudo service vsftpd restart
 
-Sale otro error, vuelvo a editar y desactivar la línea de login 
-#  Chroot_list_enable =Yes
+Sale otro error, vuelvo a editar y desactivar comentando la línea de login 
+ Chroot_list_enable =Yes
 
 Vuelvo a reiniciar. 
 Crear en Filezilla prueba.txt dentro del FTP
@@ -136,7 +136,7 @@ En la derecha creamos un directorio en Servidor-1 llamado phpMyAdmin. Selecciona
 Vuelvo a Putty y desde el origen hacemos sudo cp -r home/servidor-1/phpMyAdmin  /var/www/phpMyAdmin  para copiarlo.
 Ahora vamos a cd /var/www 
 ls
-y comprobamos que tenemos la carpeta phpMyAdmin.
+y comprobamos que tenemos la carpeta phpMyAdmin
 Desde el navegador 192.168.183/phpMyAdmin nos dan la bienvenida 
 Ponemos el usuario root y la contraseña  
 Continuamos
