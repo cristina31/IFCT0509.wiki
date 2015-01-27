@@ -31,7 +31,8 @@ $sudo apt-get install apache2
 
 y reiniciamos la máquina 
 
-$sudo reboot para que acepte los cambios.```
+$sudo reboot para que acepte los cambios.
+```
 
 Ponemos ifconfig en el servidor para ver la ip  y la ponemos en nuestro navegador, aparecerá la página de Apache, así sabemos que está bien instalado 
 
