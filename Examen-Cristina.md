@@ -40,7 +40,7 @@ Ahora instalaremos **MySQL**
 
 ```bash
 $sudo apt-get install mysql-server php5-mysql
-nos pide contraseña (he puesto la misma en mayúsculas) 
+nos pide contraseña  
 $sudo mysql_install_db
 Esto nos instalará la base de datos
 $sudo mysql_secure_installation
@@ -147,6 +147,8 @@ Hacemos click en base de datos y creamos wordpres1
 Agregamos usuario wordpres1
 servidor localhost
 contraseña servidor-1
+
+
 
 
 
